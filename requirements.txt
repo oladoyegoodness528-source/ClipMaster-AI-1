@@ -1,0 +1,8 @@
+
+python-telegram-bot
+fastapi
+uvicorn[standard]
+yt-dlp
+python-multipart
+aiofiles
+python-dotenv
